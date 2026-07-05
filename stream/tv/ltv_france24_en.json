@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "France 24 English",
+      "title": "International news from Paris",
+      "url": "https://stream.francetvinfo.fr/live/france24-en/france24_en.isml/.m3u8"
+    }
+  ]
+}

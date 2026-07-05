@@ -1,0 +1,15 @@
+{
+  "id": "com.daeagent.livetv",
+  "version": "1.0.0",
+  "name": "Live TV",
+  "description": "Free live TV channels - news, music, documentaries",
+  "types": ["tv"],
+  "catalogs": [
+    {
+      "type": "tv",
+      "id": "livetv",
+      "name": "Live TV"
+    }
+  ],
+  "idPrefixes": ["ltv_"]
+}

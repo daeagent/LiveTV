@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "DW News",
+      "title": "Deutsche Welle - German international news",
+      "url": "https://dwamdstream102.akamaized.net/live/dwstream102/live1/index.m3u8"
+    }
+  ]
+}

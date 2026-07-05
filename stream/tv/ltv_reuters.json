@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "Reuters",
+      "title": "Reuters live business and world news",
+      "url": "https://reuters-reutersnow-live.plex.wurl.tv/playlist.m3u8"
+    }
+  ]
+}

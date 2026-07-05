@@ -1,0 +1,124 @@
+{
+  "metas": [
+    {
+      "id": "ltv_aljazeera_en",
+      "type": "tv",
+      "name": "Al Jazeera English",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f2/Aljazeera.svg/200px-Aljazeera.svg.png",
+      "posterShape": "landscape",
+      "description": "24/7 news from the Middle East and the world"
+    },
+    {
+      "id": "ltv_france24_en",
+      "type": "tv",
+      "name": "France 24 English",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/France_24_logo.svg/200px-France_24_logo.svg.png",
+      "posterShape": "landscape",
+      "description": "International news from Paris"
+    },
+    {
+      "id": "ltv_dw_news",
+      "type": "tv",
+      "name": "DW News",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/DW_Logo_2012.svg/200px-DW_Logo_2012.svg.png",
+      "posterShape": "landscape",
+      "description": "Deutsche Welle - German international news"
+    },
+    {
+      "id": "ltv_nhk_world",
+      "type": "tv",
+      "name": "NHK World Japan",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/NHK_World-Japan_logo.svg/200px-NHK_World-Japan_logo.svg.png",
+      "posterShape": "landscape",
+      "description": "Japan's international broadcasting service"
+    },
+    {
+      "id": "ltv_cgtn_en",
+      "type": "tv",
+      "name": "CGTN English",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/CGTN_logo.svg/200px-CGTN_logo.svg.png",
+      "posterShape": "landscape",
+      "description": "China Global Television Network"
+    },
+    {
+      "id": "ltv_bloomberg",
+      "type": "tv",
+      "name": "Bloomberg TV",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Bloomberg_logo.svg/200px-Bloomberg_logo.svg.png",
+      "posterShape": "landscape",
+      "description": "Financial news and market data 24/7"
+    },
+    {
+      "id": "ltv_euronews_en",
+      "type": "tv",
+      "name": "Euronews English",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Euronews_2016_logo.svg/200px-Euronews_2016_logo.svg.png",
+      "posterShape": "landscape",
+      "description": "European perspective on world news"
+    },
+    {
+      "id": "ltv_cna",
+      "type": "tv",
+      "name": "CNA Live",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6d/Channel_NewsAsia_logo.svg/200px-Channel_NewsAsia_logo.svg.png",
+      "posterShape": "landscape",
+      "description": "Channel News Asia - Singapore international news"
+    },
+    {
+      "id": "ltv_trt_world",
+      "type": "tv",
+      "name": "TRT World",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/TRT_World_logo.svg/200px-TRT_World_logo.svg.png",
+      "posterShape": "landscape",
+      "description": "Turkish Radio and Television - international news"
+    },
+    {
+      "id": "ltv_arirang",
+      "type": "tv",
+      "name": "Arirang TV",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Arirang_TV_logo.svg/200px-Arirang_TV_logo.svg.png",
+      "posterShape": "landscape",
+      "description": "Korean international broadcasting"
+    },
+    {
+      "id": "ltv_reuters",
+      "type": "tv",
+      "name": "Reuters",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Reuters_logo.svg/200px-Reuters_logo.svg.png",
+      "posterShape": "landscape",
+      "description": "Reuters live business and world news"
+    },
+    {
+      "id": "ltv_cbs_news",
+      "type": "tv",
+      "name": "CBS News",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/CBS_News.svg/200px-CBS_News.svg.png",
+      "posterShape": "landscape",
+      "description": "CBS News 24/7 live stream"
+    },
+    {
+      "id": "ltv_abc_news",
+      "type": "tv",
+      "name": "ABC News Live",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ABC_News_logo.svg/200px-ABC_News_logo.svg.png",
+      "posterShape": "landscape",
+      "description": "ABC News 24/7 live stream"
+    },
+    {
+      "id": "ltv_lofi",
+      "type": "tv",
+      "name": "lofi hip hop radio",
+      "poster": "https://i.ytimg.com/vi/jfKfPfyJRdk/hqdefault.jpg",
+      "posterShape": "landscape",
+      "description": "beats to relax/study to"
+    },
+    {
+      "id": "ltv_jazz_radio",
+      "type": "tv",
+      "name": "Jazz Radio",
+      "poster": "https://www.jazzradio.com/images/jazzradio-logo.png",
+      "posterShape": "landscape",
+      "description": "Smooth jazz vibes"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "ABC News Live",
+      "title": "ABC News 24/7 live stream",
+      "url": "https://content.uplynk.com/channel/3324f2467c414329b3b0cc5cd987b6be.m3u8"
+    }
+  ]
+}

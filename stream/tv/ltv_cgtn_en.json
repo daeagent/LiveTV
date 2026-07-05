@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "CGTN English",
+      "title": "China Global Television Network",
+      "url": "https://english.cctv.com/live/cctv_English/index.m3u8"
+    }
+  ]
+}

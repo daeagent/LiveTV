@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "Bloomberg TV",
+      "title": "Financial news and market data 24/7",
+      "url": "https://bloomberg-cmdl-live.akamaized.net/live/us/BloombergLive/default/main_1.m3u8"
+    }
+  ]
+}

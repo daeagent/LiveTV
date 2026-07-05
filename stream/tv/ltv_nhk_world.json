@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "NHK World Japan",
+      "title": "Japan's international broadcasting service",
+      "url": "https://nhkwlive-ojp.akamaized.net/hls/live/2003459/nhkwlive-ojp-en/index.m3u8"
+    }
+  ]
+}

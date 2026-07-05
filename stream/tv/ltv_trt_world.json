@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "TRT World",
+      "title": "Turkish Radio and Television - international news",
+      "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8"
+    }
+  ]
+}

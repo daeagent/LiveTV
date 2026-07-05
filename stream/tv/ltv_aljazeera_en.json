@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "Al Jazeera English",
+      "title": "24/7 news from the Middle East and the world",
+      "url": "https://live-hls-web-aje.getaj.net/AJE/index.m3u8"
+    }
+  ]
+}
